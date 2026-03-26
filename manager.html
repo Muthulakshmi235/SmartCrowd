@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manager Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- face-api.js first, then your script, both deferred -->
+    <script defer src="https://cdn.jsdelivr.net/npm/face-api.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Manager Dashboard</h1>
+
+    <!-- Login Section -->
+    <div id="loginSection">
+        <input type="password" id="managerPassword" placeholder="Enter Manager Password">
+        <button id="loginButton" disabled>Login</button>
+        <p id="loadingMsg">Loading models, please wait...</p>
+    </div>
+
+    <!-- Manager Panel -->
+    <div id="managerPanel" style="display:none;">
+        
+        <h2>Live Crowd Count (IR Sensor)</h2>
+        <div class="card">
+            <h2 id="countDisplay">Loading...</h2>
+        </div>
+
+        <h2>Camera Live Feed (Fraud Detection)</h2>
+        <div class="video-container">
+            <video id="video" autoplay muted></video>
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <h3 id="cameraCount">Visible Faces: 0</h3>
+    </div>
+
+</div>
+
+</body>
+</html>

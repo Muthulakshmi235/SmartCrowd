@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Crowd Monitoring - Customer View</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Bank Live Crowd Count</h1>
+    <div class="card">
+        <h2 id="countDisplay">Loading...</h2>
+    </div>
+
+    <p class="note">This count is updated using IR sensors & ThingSpeak.</p>
+
+    <a href="manager.html" class="button">Manager Login</a>
+</div>
+
+<script src="script.js"></script>
+<script>
+    startThingSpeak();  // Only count, no camera
+</script>
+
+</body>
+</html>
